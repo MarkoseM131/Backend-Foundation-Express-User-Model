@@ -50,6 +50,7 @@ This is a **Creator's Platform** backend built with industry best practices. It 
 **Purpose:** Provide a secure, scalable backend for user management
 
 ### Core Capabilities:
+
 - 🔐 Secure user registration with bcrypt password hashing
 - 👤 Complete user CRUD operations
 - 📦 MongoDB integration with Mongoose ODM
@@ -61,16 +62,16 @@ This is a **Creator's Platform** backend built with industry best practices. It 
 
 ## 🚀 Features
 
-| Feature | Details |
-|---------|---------|
-| **User Registration** | Secure sign-up with email validation and password hashing |
-| **User Management** | Full CRUD (Create, Read, Update, Delete) operations |
-| **Database** | MongoDB with Mongoose ODM for data persistence |
-| **Security** | Bcrypt hashing (10 rounds), input validation, unique constraints |
-| **Error Handling** | Proper HTTP status codes and user-friendly messages |
-| **API Style** | RESTful with JSON requests/responses |
-| **Documentation** | Complete README with examples and guides |
-| **Testing** | Pre-tested endpoints ready for verification |
+| Feature               | Details                                                          |
+| --------------------- | ---------------------------------------------------------------- |
+| **User Registration** | Secure sign-up with email validation and password hashing        |
+| **User Management**   | Full CRUD (Create, Read, Update, Delete) operations              |
+| **Database**          | MongoDB with Mongoose ODM for data persistence                   |
+| **Security**          | Bcrypt hashing (10 rounds), input validation, unique constraints |
+| **Error Handling**    | Proper HTTP status codes and user-friendly messages              |
+| **API Style**         | RESTful with JSON requests/responses                             |
+| **Documentation**     | Complete README with examples and guides                         |
+| **Testing**           | Pre-tested endpoints ready for verification                      |
 
 ## 📁 Project Structure
 
@@ -105,20 +106,21 @@ MERN project/
 
 ## �️ Tech Stack
 
-| Layer | Technology | Version |
-|-------|-----------|---------|
-| **Runtime** | Node.js | v14+ |
-| **Server** | Express.js | v5.x |
-| **Database** | MongoDB | v4.0+ |
-| **ODM** | Mongoose | v9.x |
-| **Security** | Bcrypt | v6.x |
-| **Frontend** | React | v18+ |
-| **Build Tool** | Vite | v4.x |
-| **Package Manager** | npm | v6+ |
+| Layer               | Technology | Version |
+| ------------------- | ---------- | ------- |
+| **Runtime**         | Node.js    | v14+    |
+| **Server**          | Express.js | v5.x    |
+| **Database**        | MongoDB    | v4.0+   |
+| **ODM**             | Mongoose   | v9.x    |
+| **Security**        | Bcrypt     | v6.x    |
+| **Frontend**        | React      | v18+    |
+| **Build Tool**      | Vite       | v4.x    |
+| **Package Manager** | npm        | v6+     |
 
 ## 📋 Prerequisites
 
 ### System Requirements
+
 - **Node.js**: v14 or higher ([Download](https://nodejs.org/))
 - **npm**: v6 or higher (comes with Node.js)
 - **MongoDB**: One of:
@@ -126,12 +128,14 @@ MERN project/
   - Cloud: MongoDB Atlas (free tier)
 
 ### Verify Installation
+
 ```bash
 node --version    # Should show v14+
 npm --version     # Should show v6+
 ```
 
 ### Tools (Optional but Recommended)
+
 - **Postman**: API testing ([Download](https://www.postman.com/downloads/))
 - **MongoDB Compass**: Database GUI ([Download](https://www.mongodb.com/products/compass))
 - **VS Code**: Code editor ([Download](https://code.visualstudio.com/))
